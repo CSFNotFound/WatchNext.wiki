@@ -13,3 +13,21 @@ Semaine du 26 septembre
 
 Semaine du 2 octobre.
 - Implémentation de la navigation entre les pages grâce à la tab de navigation.
+
+Semaine du 9 octobre
+- Implémentation de la librairie react-native-youtube qui permet de gérer les videos. (Avec modifications du code de base)
+  --> Voir https://github.com/inProgress-team/react-native-youtube
+- Implémentation d'une navbar. (Dans le haut de l'écran)
+- Apprentissage des listview. (composant natif de react-native)
+
+Semaine 16 octobre
+- Recherche sur l'utilisation des listview personnalisé (composant natif de react-native)
+- Implémenter la librairie react-native-swipeout et personnalisation pour nos besoins.
+  --> https://github.com/dancormier/react-native-swipeout
+- Implémentation de la listview pour les films en favoris.
+
+Semaine 23 octobre
+- Personnalisation de la liste des favoris.
+- Optimisation du lecteur video avec épuration de l'interface.
+
+
